@@ -1,0 +1,125 @@
+{
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "aime26": {
+    "card": null,
+    "avg_at_k": 91.7,
+    "k": 4,
+    "per_pass": {
+      "0": 96.7,
+      "1": 96.7,
+      "2": 83.3,
+      "3": 90.0
+    },
+    "per_pass_n": {
+      "0": 30,
+      "1": 30,
+      "2": 30,
+      "3": 30
+    },
+    "n_items": 30,
+    "complete": true,
+    "pending": 0,
+    "unresolved": [],
+    "truncated": 8,
+    "truncation_rate": 6.7,
+    "no_answer": 8,
+    "requests": 120,
+    "median_completion_tokens": 9021,
+    "max_completion_tokens": 81920,
+    "median_gen_tok_s": 35.6,
+    "hours_of_requests": 16.8
+  },
+  "gpqa": {
+    "card": null,
+    "avg_at_k": 85.6,
+    "k": 2,
+    "per_pass": {
+      "0": 83.3,
+      "1": 87.9
+    },
+    "per_pass_n": {
+      "0": 198,
+      "1": 198
+    },
+    "n_items": 198,
+    "complete": true,
+    "pending": 0,
+    "unresolved": [],
+    "truncated": 20,
+    "truncation_rate": 5.1,
+    "no_answer": 20,
+    "requests": 396,
+    "median_completion_tokens": 10502,
+    "max_completion_tokens": 81920,
+    "median_gen_tok_s": 23.6,
+    "hours_of_requests": 85.5,
+    "mcq_patterns": {
+      "answer_field": 376,
+      "none": 20
+    }
+  },
+  "hmmt26": {
+    "card": null,
+    "avg_at_k": 85.6,
+    "k": 4,
+    "per_pass": {
+      "0": 87.9,
+      "1": 78.8,
+      "2": 87.9,
+      "3": 87.9
+    },
+    "per_pass_n": {
+      "0": 33,
+      "1": 33,
+      "2": 33,
+      "3": 33
+    },
+    "n_items": 33,
+    "complete": true,
+    "pending": 0,
+    "unresolved": [],
+    "truncated": 11,
+    "truncation_rate": 8.3,
+    "no_answer": 11,
+    "requests": 132,
+    "median_completion_tokens": 13371,
+    "max_completion_tokens": 81920,
+    "median_gen_tok_s": 28.2,
+    "hours_of_requests": 34.6
+  },
+  "memory_by_bench": {
+    "aime26": {
+      "window": [
+        "2026-12-03T06:01:37",
+        "2026-12-03T14:32:23"
+      ],
+      "samples": 21907,
+      "min_free_pct": 11.0,
+      "max_wired_gb": 39.07,
+      "max_compressed_gb": 3.65,
+      "max_swap_used_mb": 435.19
+    },
+    "gpqa": {
+      "window": [
+        "2026-12-08T10:40:39",
+        "2026-12-09T08:10:49"
+      ],
+      "samples": 76209,
+      "min_free_pct": 14.0,
+      "max_wired_gb": 34.7,
+      "max_compressed_gb": 6.73,
+      "max_swap_used_mb": 1375.06
+    },
+    "hmmt26": {
+      "window": [
+        "2026-12-03T14:33:27",
+        "2026-12-04T03:21:57"
+      ],
+      "samples": 34619,
+      "min_free_pct": 11.0,
+      "max_wired_gb": 38.76,
+      "max_compressed_gb": 3.15,
+      "max_swap_used_mb": 320.94
+    }
+  }
+}

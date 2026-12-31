@@ -1,0 +1,6 @@
+{
+  "harness": "v1",
+  "scripts": {
+    "long_session.py": "bbce4450e8037389dd7ce876abab7293722ea0921d32a769c27e29c2e6d6f80c"
+  }
+}

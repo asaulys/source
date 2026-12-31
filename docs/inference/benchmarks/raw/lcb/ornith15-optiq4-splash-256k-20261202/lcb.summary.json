@@ -1,0 +1,88 @@
+{
+  "lcb": {
+    "provisional": true,
+    "n_full": 175,
+    "n_window": 131,
+    "passes": [
+      0,
+      1
+    ],
+    "per_pass": {
+      "0": {
+        "n_final": 175,
+        "complete": true,
+        "correct_full": 119,
+        "correct_window": 84,
+        "full": 68.0,
+        "window": 64.1,
+        "timeouts": 0,
+        "killed": 0,
+        "scorer_crash": 0,
+        "no_code": 43,
+        "truncated": 43,
+        "gen_errors": 0
+      },
+      "1": {
+        "n_final": 175,
+        "complete": true,
+        "correct_full": 115,
+        "correct_window": 83,
+        "full": 65.7,
+        "window": 63.4,
+        "timeouts": 0,
+        "killed": 0,
+        "scorer_crash": 0,
+        "no_code": 48,
+        "truncated": 49,
+        "gen_errors": 0
+      }
+    },
+    "avg_at_k_full": 66.8,
+    "avg_at_k_window": 63.8,
+    "complete": true,
+    "updated": "2026-12-09T10:05:55"
+  },
+  "lcb_final": {
+    "provisional": false,
+    "n_full": 175,
+    "n_window": 131,
+    "passes": [
+      0,
+      1
+    ],
+    "per_pass": {
+      "0": {
+        "n_final": 175,
+        "complete": true,
+        "correct_full": 119,
+        "correct_window": 84,
+        "full": 68.0,
+        "window": 64.1,
+        "timeouts": 0,
+        "killed": 0,
+        "scorer_crash": 0,
+        "no_code": 43,
+        "truncated": 43,
+        "gen_errors": 0
+      },
+      "1": {
+        "n_final": 175,
+        "complete": true,
+        "correct_full": 115,
+        "correct_window": 83,
+        "full": 65.7,
+        "window": 63.4,
+        "timeouts": 0,
+        "killed": 0,
+        "scorer_crash": 0,
+        "no_code": 48,
+        "truncated": 49,
+        "gen_errors": 0
+      }
+    },
+    "avg_at_k_full": 66.8,
+    "avg_at_k_window": 63.8,
+    "complete": true,
+    "updated": "2026-12-09T10:05:55"
+  }
+}

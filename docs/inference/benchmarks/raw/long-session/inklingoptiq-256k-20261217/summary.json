@@ -1,0 +1,174 @@
+{
+  "session-0": {
+    "requests": 64,
+    "errors": 0,
+    "first_error": null,
+    "max_prompt_tokens": 234106,
+    "files_read": 20,
+    "probes_correct": "19/19",
+    "probes_by_depth": {
+      "0-64K": "2/2",
+      "128-192K": "3/3",
+      "192-maxK": "10/10",
+      "64-128K": "4/4"
+    },
+    "fact_probes": "14/14",
+    "file_probes": "5/5",
+    "end_line_kept": "38/39",
+    "cut_off_replies": 0,
+    "empty_replies": 0,
+    "empty_replies_on_probes": 0,
+    "median_gen_tok_s_by_context": {
+      "0-64K": 62.9,
+      "128-192K": 36.1,
+      "192-maxK": 33.2,
+      "64-128K": 46.6
+    },
+    "median_prefill_tok_s_by_context": {
+      "0-64K": 540.4,
+      "128-192K": 250.8,
+      "192-maxK": 208.2,
+      "64-128K": 337.6
+    },
+    "hours": 0.42
+  },
+  "session-1": {
+    "requests": 59,
+    "errors": 0,
+    "first_error": null,
+    "max_prompt_tokens": 237448,
+    "files_read": 19,
+    "probes_correct": "19/19",
+    "probes_by_depth": {
+      "0-64K": "3/3",
+      "128-192K": "5/5",
+      "192-maxK": "10/10",
+      "64-128K": "1/1"
+    },
+    "fact_probes": "14/14",
+    "file_probes": "5/5",
+    "end_line_kept": "39/39",
+    "cut_off_replies": 0,
+    "empty_replies": 0,
+    "empty_replies_on_probes": 0,
+    "median_gen_tok_s_by_context": {
+      "0-64K": 11.5,
+      "128-192K": 12.7,
+      "192-maxK": 16.7,
+      "64-128K": 15.2
+    },
+    "median_prefill_tok_s_by_context": {
+      "0-64K": 214.2,
+      "128-192K": 94.5,
+      "192-maxK": 58.0,
+      "64-128K": 65.8
+    },
+    "hours": 1.45
+  },
+  "session-2": {
+    "requests": 67,
+    "errors": 0,
+    "first_error": null,
+    "max_prompt_tokens": 233577,
+    "files_read": 23,
+    "probes_correct": "19/19",
+    "probes_by_depth": {
+      "0-64K": "2/2",
+      "128-192K": "3/3",
+      "192-maxK": "10/10",
+      "64-128K": "4/4"
+    },
+    "fact_probes": "14/14",
+    "file_probes": "5/5",
+    "end_line_kept": "43/43",
+    "cut_off_replies": 0,
+    "empty_replies": 0,
+    "empty_replies_on_probes": 0,
+    "median_gen_tok_s_by_context": {
+      "0-64K": 17.9,
+      "128-192K": 13.2,
+      "192-maxK": 10.1,
+      "64-128K": 17.1
+    },
+    "median_prefill_tok_s_by_context": {
+      "0-64K": 261.1,
+      "128-192K": 98.1,
+      "192-maxK": 91.8,
+      "64-128K": 162.1
+    },
+    "hours": 1.35
+  },
+  "session-3": {
+    "requests": 63,
+    "errors": 0,
+    "first_error": null,
+    "max_prompt_tokens": 235702,
+    "files_read": 21,
+    "probes_correct": "19/19",
+    "probes_by_depth": {
+      "0-64K": "3/3",
+      "128-192K": "3/3",
+      "192-maxK": "10/10",
+      "64-128K": "3/3"
+    },
+    "fact_probes": "14/14",
+    "file_probes": "5/5",
+    "end_line_kept": "33/41",
+    "cut_off_replies": 0,
+    "empty_replies": 0,
+    "empty_replies_on_probes": 0,
+    "median_gen_tok_s_by_context": {
+      "0-64K": 17.6,
+      "128-192K": 10.5,
+      "192-maxK": 8.6,
+      "64-128K": 16.3
+    },
+    "median_prefill_tok_s_by_context": {
+      "0-64K": 263.4,
+      "128-192K": 62.9,
+      "192-maxK": 78.4,
+      "64-128K": 151.7
+    },
+    "hours": 1.41
+  },
+  "session-4": {
+    "requests": 62,
+    "errors": 0,
+    "first_error": null,
+    "max_prompt_tokens": 238671,
+    "files_read": 21,
+    "probes_correct": "19/19",
+    "probes_by_depth": {
+      "0-64K": "2/2",
+      "128-192K": "4/4",
+      "192-maxK": "10/10",
+      "64-128K": "3/3"
+    },
+    "fact_probes": "14/14",
+    "file_probes": "5/5",
+    "end_line_kept": "41/41",
+    "cut_off_replies": 0,
+    "empty_replies": 0,
+    "empty_replies_on_probes": 0,
+    "median_gen_tok_s_by_context": {
+      "0-64K": 18.0,
+      "128-192K": 13.5,
+      "192-maxK": 28.1,
+      "64-128K": 17.3
+    },
+    "median_prefill_tok_s_by_context": {
+      "0-64K": 225.9,
+      "128-192K": 56.1,
+      "192-maxK": 125.0,
+      "64-128K": 118.7
+    },
+    "hours": 1.47
+  },
+  "memory": {
+    "samples": 6707,
+    "min_free_pct": 11.0,
+    "max_wired_gb": 39.39,
+    "max_compressed_gb": 2.15,
+    "max_swap_used_mb": 681.69
+  }
+}

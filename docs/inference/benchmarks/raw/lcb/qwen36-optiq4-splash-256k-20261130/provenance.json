@@ -1,0 +1,6 @@
+{
+  "harness": "v2",
+  "scripts": {
+    "run_lcb.py": "c993c644508faecb1f6e59094673b21d721427d01aafe84608c6a27557ae9a95"
+  }
+}
