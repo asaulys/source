@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-labelledby="t" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">You brief the agent; it works through tools, integrations and memory</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker></defs>
+<rect width="760" height="360" rx="8" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" fill="#1f2328" font-weight="600">You brief the agent; it works through tools, integrations and memory</text>
+<rect x="24" y="174" width="120" height="56" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="84" y="198" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">You</text>
+<text x="84" y="216" font-size="11.5" fill="#59636e" text-anchor="middle">brief and approve</text>
+<rect x="184" y="72" width="300" height="260" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="200" y="90" font-size="13" fill="#1f2328" font-weight="600">Agent: Claude Code, Codex or Antigravity</text>
+<text x="200" y="105" font-size="11.5" fill="#59636e">role + workstation</text>
+<rect x="200" y="112" width="268" height="40" rx="8" fill="#2a78d6" fill-opacity="0.12" stroke="#2a78d6" stroke-width="2"/>
+<text x="216" y="136" font-size="13" fill="#1f2328"><tspan font-weight="600">Model</tspan><tspan fill="#59636e"> the person in the seat</tspan></text>
+<rect x="200" y="164" width="268" height="40" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="216" y="188" font-size="13" fill="#1f2328"><tspan font-weight="600">CLAUDE.md / AGENTS.md</tspan><tspan fill="#59636e"> SOP</tspan></text>
+<rect x="200" y="216" width="126" height="40" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="263" y="240" font-size="13" fill="#1f2328" text-anchor="middle"><tspan font-weight="600">Skills</tspan><tspan fill="#59636e"> runbooks</tspan></text>
+<rect x="342" y="216" width="126" height="40" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="405" y="240" font-size="13" fill="#1f2328" text-anchor="middle"><tspan font-weight="600">Hooks</tspan><tspan fill="#59636e"> checklists</tspan></text>
+<rect x="200" y="268" width="268" height="40" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="216" y="292" font-size="13" fill="#1f2328"><tspan font-weight="600">Subagents</tspan><tspan fill="#59636e"> juniors with a clear brief</tspan></text>
+<path d="M144 202H184" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M484 126H560" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M484 202H560" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M484 278H560" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<line x1="522" y1="92" x2="522" y2="312" stroke="#2a78d6" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="522" y="84" font-size="11.5" fill="#1f2328" font-weight="600" text-anchor="middle">permissions</text>
+<text x="522" y="350" font-size="11.5" fill="#59636e" text-anchor="middle">asks before risky actions</text>
+<rect x="560" y="100" width="176" height="52" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="576" y="122" font-size="13" fill="#1f2328" font-weight="600">Tools</text>
+<text x="576" y="140" font-size="11.5" fill="#59636e">files, commands, web</text>
+<rect x="560" y="176" width="176" height="52" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="576" y="198" font-size="13" fill="#1f2328" font-weight="600">MCP servers</text>
+<text x="576" y="216" font-size="11.5" fill="#59636e">integrations: PSA, RMM</text>
+<rect x="560" y="252" width="176" height="52" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="576" y="274" font-size="13" fill="#1f2328" font-weight="600">Memory</text>
+<text x="576" y="292" font-size="11.5" fill="#59636e">e.g. Hindsight (section 7)</text>
+</svg>

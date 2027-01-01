@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" width="760" height="236" role="img" aria-labelledby="t" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Every stage ends at a gate you check before the next one starts</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker></defs>
+<rect width="760" height="236" rx="8" fill="#ffffff"/>
+<text x="24" y="32" font-size="15" fill="#1f2328" font-weight="600">Every stage ends at a gate you check before the next one starts</text>
+<rect x="24" y="64" width="124" height="60" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="86" y="90" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">1. Research</text>
+<text x="86" y="109" font-size="11.5" fill="#59636e" text-anchor="middle">senior model</text>
+<path d="M86 134l7 7l-7 7l-7 -7z" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="86" y="172" font-size="11.5" fill="#1f2328" text-anchor="middle">Sources official</text>
+<text x="86" y="188" font-size="11.5" fill="#1f2328" text-anchor="middle">and current?</text>
+<path d="M148 94H168" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<rect x="168" y="64" width="124" height="60" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="230" y="90" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">2. Design</text>
+<text x="230" y="109" font-size="11.5" fill="#59636e" text-anchor="middle">senior model</text>
+<path d="M230 134l7 7l-7 7l-7 -7z" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="230" y="172" font-size="11.5" fill="#1f2328" text-anchor="middle">You read and</text>
+<text x="230" y="188" font-size="11.5" fill="#1f2328" text-anchor="middle">approve it</text>
+<path d="M292 94H312" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<rect x="312" y="64" width="124" height="60" rx="8" fill="#2a78d6" fill-opacity="0.12" stroke="#2a78d6" stroke-width="2"/>
+<text x="374" y="90" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">3. Plan</text>
+<text x="374" y="109" font-size="11.5" fill="#59636e" text-anchor="middle">senior model</text>
+<path d="M374 134l7 7l-7 7l-7 -7z" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="374" y="172" font-size="11.5" fill="#1f2328" font-weight="600" text-anchor="middle">CAB: you</text>
+<text x="374" y="188" font-size="11.5" fill="#1f2328" font-weight="600" text-anchor="middle">approve the plan</text>
+<path d="M436 94H456" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<rect x="456" y="64" width="124" height="60" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="518" y="90" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">4. Implement</text>
+<text x="518" y="109" font-size="11.5" fill="#59636e" text-anchor="middle">cheaper model</text>
+<path d="M518 134l7 7l-7 7l-7 -7z" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="518" y="172" font-size="11.5" fill="#1f2328" text-anchor="middle">Checks pass,</text>
+<text x="518" y="188" font-size="11.5" fill="#1f2328" text-anchor="middle">second review</text>
+<path d="M580 94H600" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<rect x="600" y="64" width="124" height="60" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="662" y="90" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">5. Deploy</text>
+<text x="662" y="109" font-size="11.5" fill="#59636e" text-anchor="middle">either</text>
+<path d="M662 134l7 7l-7 7l-7 -7z" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="662" y="172" font-size="11.5" fill="#1f2328" text-anchor="middle">Works the way</text>
+<text x="662" y="188" font-size="11.5" fill="#1f2328" text-anchor="middle">a user uses it</text>
+<text x="24" y="220" font-size="11.5" fill="#59636e">A gate that fails sends the work back to the stage before it. Each stage writes its result to a file.</text>
+</svg>

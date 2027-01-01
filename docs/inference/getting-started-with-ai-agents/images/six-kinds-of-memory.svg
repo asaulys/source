@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" role="img" aria-labelledby="t" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Agent memory runs from the desk to a knowledge base that writes itself</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker></defs>
+<rect width="760" height="410" rx="8" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" fill="#1f2328" font-weight="600">Agent memory runs from the desk to a knowledge base that writes itself</text>
+<text x="80" y="62" font-size="11.5" fill="#59636e">Kind of memory</text>
+<text x="364" y="62" font-size="11.5" fill="#59636e">New-hire analogy</text>
+<text x="720" y="62" font-size="11.5" fill="#59636e" text-anchor="end">Lasts</text>
+<path d="M36 76V366" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<rect x="64" y="76" width="672" height="40" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="80" y="101" font-size="13" fill="#1f2328" font-weight="600">Context window</text>
+<text x="364" y="101" font-size="13" fill="#1f2328">The desk</text>
+<text x="720" y="101" font-size="11.5" fill="#59636e" text-anchor="end">this session</text>
+<rect x="64" y="126" width="672" height="40" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="80" y="151" font-size="13" fill="#1f2328" font-weight="600">CLAUDE.md / AGENTS.md</text>
+<text x="364" y="151" font-size="13" fill="#1f2328">The SOP sheet</text>
+<text x="720" y="151" font-size="11.5" fill="#59636e" text-anchor="end">until you edit it</text>
+<rect x="64" y="176" width="672" height="40" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="80" y="201" font-size="13" fill="#1f2328" font-weight="600">File-based memory</text>
+<text x="364" y="201" font-size="13" fill="#1f2328">The hire’s own notebook</text>
+<text x="720" y="201" font-size="11.5" fill="#59636e" text-anchor="end">across sessions</text>
+<rect x="64" y="226" width="672" height="40" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="80" y="251" font-size="13" fill="#1f2328" font-weight="600">Work products in git</text>
+<text x="364" y="251" font-size="13" fill="#1f2328">Change records</text>
+<text x="720" y="251" font-size="11.5" fill="#59636e" text-anchor="end">the project’s life</text>
+<rect x="64" y="276" width="672" height="40" rx="8" fill="none" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="80" y="301" font-size="13" fill="#1f2328" font-weight="600">RAG over documents</text>
+<text x="364" y="301" font-size="13" fill="#1f2328">The documentation system</text>
+<text x="720" y="301" font-size="11.5" fill="#59636e" text-anchor="end">as long as you keep it</text>
+<rect x="64" y="326" width="672" height="40" rx="8" fill="#2a78d6" fill-opacity="0.12" stroke="#2a78d6" stroke-width="2"/>
+<text x="80" y="351" font-size="13" fill="#1f2328" font-weight="600">Hindsight-style memory</text>
+<text x="364" y="351" font-size="13" fill="#1f2328">A KB that writes itself</text>
+<text x="720" y="351" font-size="11.5" fill="#59636e" text-anchor="end">all projects, all agents</text>
+<text x="24" y="394" font-size="11.5" fill="#59636e">Shortest-lived at the top, longest-lived at the bottom. The layers stack; each covers what the one above forgets.</text>
+</svg>
