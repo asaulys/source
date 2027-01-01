@@ -1,0 +1,29 @@
+# Optional: run Hindsight in Docker instead of Python.
+# Don't run both: they use the same port and keep separate memories.
+#
+#   Start:  docker compose up -d       (from this folder)
+#   Stop:   docker compose down        (keeps your memories)
+#   DANGER: docker compose down -v     deletes your memories
+#
+# The key comes from your Windows environment variable. Don't type it in here.
+
+services:
+  hindsight:
+    image: images.hindsight.ai/hindsight:latest
+    container_name: hindsight
+    restart: unless-stopped
+    shm_size: 1g
+    stop_grace_period: 75s
+    ports:
+      # 127.0.0.1 means only this PC can connect.
+      - "127.0.0.1:8888:8888"
+      - "127.0.0.1:9999:9999"
+    environment:
+      HINDSIGHT_API_LLM_PROVIDER: ${HINDSIGHT_API_LLM_PROVIDER:-anthropic}
+      HINDSIGHT_API_LLM_API_KEY: ${HINDSIGHT_API_LLM_API_KEY:?Set HINDSIGHT_API_LLM_API_KEY first (step 10.3)}
+      HINDSIGHT_API_WORKER_ID: home-pc
+    volumes:
+      - hindsight-data:/home/hindsight/.pg0
+
+volumes:
+  hindsight-data:

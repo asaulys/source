@@ -1,0 +1,19 @@
+# Codex settings for the guide "Getting started with AI agents".
+# Goes in %USERPROFILE%\.codex\config.toml
+
+# Ask me when a command needs to go beyond the limits below.
+approval_policy = "on-request"
+
+# Codex may change files in the project folder, and nowhere else.
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+# Commands can't use the network unless I approve it.
+network_access = false
+
+[features]
+# Codex's own notebook memory (section 7). It's off by default.
+# Change this to true if you want Codex to keep notes between sessions.
+memories = false
+
+# Hindsight needs hooks, which are on by default. Don't turn them off here.

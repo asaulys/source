@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "defaultMode": "default",
+    "disableBypassPermissionsMode": "disable",
+    "allow": [
+      "Bash(git status)",
+      "PowerShell(git status)",
+      "Bash(git diff)",
+      "PowerShell(git diff)",
+      "Bash(git diff --staged)",
+      "PowerShell(git diff --staged)",
+      "Bash(git diff --stat)",
+      "PowerShell(git diff --stat)",
+      "Bash(git log --oneline)",
+      "PowerShell(git log --oneline)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "PowerShell(git push *)",
+      "Bash(git reset *)",
+      "PowerShell(git reset *)",
+      "Bash(git clean *)",
+      "PowerShell(git clean *)",
+      "Bash(git restore *)",
+      "PowerShell(git restore *)",
+      "Bash(npm install *)",
+      "PowerShell(npm install *)",
+      "Bash(npx *)",
+      "PowerShell(npx *)",
+      "Bash(pip install *)",
+      "PowerShell(pip install *)",
+      "Bash(winget *)",
+      "PowerShell(winget *)",
+      "Bash(rm *)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(Restart-Computer *)",
+      "PowerShell(Stop-Computer *)",
+      "PowerShell(Set-ExecutionPolicy *)"
+    ],
+    "deny": [
+      "Read(//**/.env)",
+      "Read(//**/.env.*)",
+      "Read(//**/*.pem)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.codex/auth.json)",
+      "Read(~/.claude/.credentials.json)",
+      "Read(~/.hindsight/chatgpt/**)",
+      "Bash(*HINDSIGHT_API_LLM_API_KEY*)",
+      "PowerShell(*HINDSIGHT_API_LLM_API_KEY*)",
+      "Bash(*OPENROUTER_API_KEY*)",
+      "PowerShell(*OPENROUTER_API_KEY*)",
+      "Bash(git push --force *)",
+      "PowerShell(git push --force *)",
+      "Bash(git push -f *)",
+      "PowerShell(git push -f *)",
+      "PowerShell(Format-Volume *)",
+      "PowerShell(Clear-Disk *)"
+    ]
+  }
+}

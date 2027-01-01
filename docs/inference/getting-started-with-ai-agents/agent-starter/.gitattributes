@@ -1,0 +1,3 @@
+# Keep the kit byte for byte: its files use Windows line endings on purpose,
+# and agent-starter.zip is built from them (scripts/build_agent_starter_zip.py).
+* -text
