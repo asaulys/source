@@ -55,9 +55,10 @@ exists (sources in each run's `published.md`).
 Published numbers are in parentheses; a cell without one has none published.
 Qwen4's 86.9 is for the full-precision model and applies to both builds.
 
-¹ Qwen's card gives 80.4 for "LiveCodeBench v6" with no date window, sample
-count or harness stated. The v2 harness files it next to the window score, but
-that is an assumption, not something the card says.
+¹ Qwen's card gives 80.4 for "LiveCodeBench v6" but does not state a date
+window, sample count or harness. We show it next to both of our LCB scores.
+The v2 harness's summary pairs it with the window score, but that is our
+assumption: the card does not say which problems it covers.
 
 ² The plain Qwen4 build is held back by the output limit, not by wrong
 answers; see "Qwen4" below. The OptiQ build's answers are about half as
