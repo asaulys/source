@@ -16,10 +16,13 @@ Only allowlisted fields are published. GPQA rows carry no model text, so no
 GPQA question or answer is reproduced. LiveCodeBench rows carry no test data.
 Home paths are replaced with `~`.
 
-Reasoning benchmarks for four local models (five runs) on one Mac (M4 Pro,
-Splash server, 256K context). The first three runs finished on 2026-12-09, and
-the audit below was done the same day. Qwen4 and the OptiQ build of Inkling 2
-Mini were added on 2026-12-13. Each run folder holds the raw rows
+Reasoning benchmarks for six 4-bit builds of four local models on one Mac
+(M4 Pro, Splash server, 256K context), run between 2026-11-30 and 2027-01-02
+under the same output limit and each model's card settings. Two models come in
+both a plain and an OptiQ build (Inkling 2 Mini, Qwen4). The audit below
+checks the scoring; "OptiQ vs plain 4-bit" repeats its checks for Qwen4
+OptiQ, whose scores differ most from its plain build. Each run folder holds
+the raw rows
 (`<bench>.jsonl`), `summary.json`, `lcb.summary.json`, `run.log`, `meta.jsonl`
 (exact arguments) and `published.md` (the numbers the model's makers or third
 parties report, with links).
@@ -31,6 +34,7 @@ parties report, with links).
 | `inkling2mini-4bit-splash-256k-20261202` | `mlx-community/Inkling-2-Mini-4bit` (reasoning effort xhigh) |
 | `qwen4-4bit-splash-256k-20261209` | `mlx-community/Qwen4-35B-A3B-4bit` (default reasoning effort, high) |
 | `inkling2mini-optiq4-splash-256k-20261210` | `mlx-community/Inkling-2-Mini-OptiQ-4bit` (reasoning effort xhigh) |
+| `qwen4-optiq4-splash-256k-20261227` | `mlx-community/Qwen4-35B-A3B-OptiQ-4bit` (default reasoning effort, high; ran 2026-12-31 to 2027-01-02) |
 | `qwen4-4bit-splash-256k-moreroom-20261214` | Qwen4's cut-off answers rerun at 261,000 tokens (section "Qwen4 with more room"; not in the Results table) |
 
 ## Results
@@ -46,15 +50,18 @@ exists (sources in each run's `published.md`).
 | Inkling 2 Mini 4-bit | 91.7 [83.3–96.7] | 85.6 [78.8–87.9] | 85.6 [83.3–87.9] (86.6) | 58.0 [56.6–59.4] | 57.2 |
 | Inkling 2 Mini OptiQ 4-bit | 94.2 [86.7–96.7] | 89.4 [84.8–93.9] | 85.7 [85.4–85.9] (86.6) | 61.7 [61.7–61.7] | 61.5 |
 | Qwen4 4-bit ² | 83.3 [83.3–83.3] | 75.8 [72.7–78.8] | 82.0 [81.3–82.8] (86.9) | 48.0 [46.9–49.1] | 46.2 |
+| Qwen4 OptiQ 4-bit | 95.8 [93.3–96.7] | 84.8 [78.8–90.9] | 86.7 [86.4–86.9] (86.9) | 68.0 [66.9–69.1] | 67.2 |
 
 Published numbers are in parentheses; a cell without one has none published.
+Qwen4's 86.9 is for the full-precision model and applies to both builds.
 
 ¹ Qwen's card gives 80.4 for "LiveCodeBench v6" with no date window, sample
 count or harness stated. The v2 harness files it next to the window score, but
 that is an assumption, not something the card says.
 
-² Qwen4 is held back by the output limit, not by wrong answers; see "Qwen4"
-below.
+² The plain Qwen4 build is held back by the output limit, not by wrong
+answers; see "Qwen4" below. The OptiQ build's answers are about half as
+long and are cut off far less (see "OptiQ vs plain 4-bit").
 
 Answers cut off at the output limit (81,920 tokens on every benchmark) count as wrong. Their
 counts are in each `summary.json` (`truncated`).
@@ -63,7 +70,7 @@ counts are in each `summary.json` (`truncated`).
 
 - **Server:** Splash on 127.0.0.1:8080, 262,144-token context, MLX 4-bit
   weights. Splash 1.7.3 for the Qwen3.6, Ornith and Inkling 4-bit runs, 1.8.0
-  for Qwen4 and Inkling OptiQ (`provenance.jsonl`).
+  for both Qwen4 builds and Inkling OptiQ (`provenance.jsonl`).
 - **AIME, HMMT, GPQA sampling:** Qwen's card settings for thinking mode:
   temperature 1.0, top_p 0.95, top_k 20, min_p 0, presence penalty 1.5.
 - **AIME, HMMT:** output limit 81,920 tokens (`run_eval.py`'s default for
@@ -79,9 +86,11 @@ counts are in each `summary.json` (`truncated`).
   presence penalty 0, output limit 81,920. Every answer is run against the
   public and private tests in a network-less container capped at 1,536 MiB.
 - **Inkling:** reasoning effort xhigh (template value 0.99) on every benchmark.
-- **Qwen4:** its card's thinking-mode settings, which match Qwen3.6's except
-  presence penalty 0 (not 1.5). Default reasoning effort (high). Splash used
-  the `incoai/Qwen4-35B-A3B-DFlash2` draft model for speculative decoding.
+- **Qwen4 (both builds):** its card's thinking-mode settings, which match
+  Qwen3.6's except presence penalty 0 (not 1.5). Default reasoning effort
+  (high). Splash used the `incoai/Qwen4-35B-A3B-DFlash2` draft model for
+  speculative decoding. The two builds' `meta.jsonl` arguments differ only
+  in run name and drain time.
 
 ## Audit (2026-12-09)
 
@@ -119,6 +128,7 @@ right.
 | Inkling 2 Mini | 137 | 57 | 10 | 97.1 |
 | Inkling 2 Mini OptiQ | 114 | 45 | 20 | 94.3 |
 | Qwen4 | 149 | 64 | 33 | 90.6 |
+| Qwen4 OptiQ | 60 | 24 | 52 | 85.1 |
 
 - **Repetition loops.** About 28 of Inkling's cut-off answers end in a loop
   that keeps repeating itself, for example "OK, I need to stop. Let me think
@@ -133,9 +143,11 @@ right.
   2025-04-06.
 - **Model dates.** Qwen3.6 came out in April 2026. Inkling 2 Mini came out on
   2026-11-20, with post-training knowledge up to 2026-09-26. Ornith 1.5's card
-  gives no release date; its collection was updated in October 2026.
-- **Effect.** All three could have seen these problems during training, which
-  would raise the math scores. Qwen's own card numbers carry the same caveat.
+  gives no release date; its collection was updated in October 2026. Qwen4
+  (both builds) came out on 2026-12-04.
+- **Effect.** All four models could have seen these problems during
+  training, which would raise the math scores. Qwen's own card numbers carry
+  the same caveat.
 
 **Bugs found and fixed.**
 - **Qwen GPQA showed 0.0 in `summary.json`.** `run_eval.py --summarize` reads
@@ -154,6 +166,9 @@ right.
   - `summary.json` already had the right two-pass numbers.
 
 ## Qwen4 (2026-12-13)
+
+This section and the next are about the plain 4-bit build. The OptiQ build
+is compared with it in "OptiQ vs plain 4-bit".
 
 **Qwen4's scores are low because a quarter to a half of its answers on the
 harder problems run past 81,920 tokens, not because of wrong answers or
@@ -204,9 +219,10 @@ Results table, where every model had 81,920 tokens.
 | LCB v6, Feb–May 2025 | 46.2 | 49.6 | | | | |
 
 - **More room helps math most, LiveCodeBench little.** AIME +5.0, HMMT
-  +6.8, GPQA +2.3, LiveCodeBench +4.0. Even so, Qwen4 stays below all four
-  other runs at 81,920 on AIME, HMMT and LiveCodeBench, and only ties
-  Qwen3.6's GPQA (84.3), so the limit explains only part of its gap.
+  +6.8, GPQA +2.3, LiveCodeBench +4.0. Even so, plain Qwen4 stays below all
+  five other builds at 81,920 on AIME, HMMT and LiveCodeBench, and only ties
+  Qwen3.6's GPQA (84.3), so the limit explains only part of its gap. Its
+  OptiQ build closes the gap at 81,920 ("OptiQ vs plain 4-bit").
 - **Long answers are often wrong.** Of the answers that finished between
   81,920 and 261,000 tokens, 6 of 9 were right on AIME, 9 of 19 on HMMT and
   GPQA, 14 of 23 on LiveCodeBench, against 94%, 93% and 87% for answers
@@ -225,16 +241,75 @@ Results table, where every model had 81,920 tokens.
 - **GPQA 82.0 vs 82.07:** `summary.json` averages the per-pass scores after
   rounding them (81.3, 82.8); the merge averages before rounding. Same rows.
 
-## OptiQ vs plain 4-bit (Inkling 2 Mini, 2026-12-13)
+## OptiQ vs plain 4-bit (Inkling 2 Mini, Qwen4)
 
-Same model, same settings, two quantizations. OptiQ (mixed precision by layer
-sensitivity) scores higher on AIME (+2.5), HMMT (+3.8) and LiveCodeBench
-(+3.7), and the same on GPQA (85.7 vs 85.6). It is cut off less often (AIME 7
-vs 8, HMMT 8 vs 11, GPQA 13 vs 20, LiveCodeBench 114 vs 137) and loops less
-on LiveCodeBench (20 vs 28). With 4 passes of 30 or 33 problems, the AIME and
-HMMT gaps are within one pass's spread; LiveCodeBench's two passes scored
-61.7 each against 56.6 and 59.4. One OptiQ LiveCodeBench answer was killed by
-the sandbox's 1,536 MiB memory cap and counts as wrong.
+Two models, each in two quantizations, with the same model, settings and
+prompts within each pair. OptiQ is mixed precision by layer sensitivity.
+Each cell is plain → OptiQ. "Cut off" counts answers at the 81,920-token
+limit; "median length" is the median answer in tokens; "finished right" is
+the share of answers that finished and were correct.
+
+| model | benchmark | score | cut off | median length | finished right |
+|---|---|---|---|---|---|
+| Inkling 2 Mini | AIME 2026 | 91.7 → 94.2 | 8 → 7 | 9,021 → 10,033 | 98.2 → 100.0% |
+| | HMMT Feb 2026 | 85.6 → 89.4 | 11 → 8 | 13,371 → 15,601 | 93.4 → 95.2% |
+| | GPQA Diamond | 85.6 → 85.7 | 20 → 13 | 10,502 → 9,804 | 90.2 → 88.5% |
+| | LCB v6, all 175 | 58.0 → 61.7 | 137 → 114 | 12,983 → 11,112 | 95.3 → 91.5% |
+| Qwen4 | AIME 2026 | 83.3 → **95.8** | 14 → 4 | 9,775 → 4,807 | 94.3 → 99.1% |
+| | HMMT Feb 2026 | 75.8 → **84.8** | 24 → 14 | 20,883 → 10,086 | 92.6 → 94.9% |
+| | GPQA Diamond | 82.0 → **86.7** | 24 → 13 | 2,110 → 1,269 | 87.4 → 89.6% |
+| | LCB v6, all 175 | 48.0 → **68.0** | 149 → 60 | 18,952 → 5,700 | 83.6 → 82.1% |
+
+- **OptiQ is better on both models, and much better on Qwen4.** For
+  Inkling the gains are small: the AIME and HMMT gaps are within one pass's
+  spread, and LiveCodeBench's two OptiQ passes scored 61.7 each against
+  56.6 and 59.4. For Qwen4 they are far outside it: OptiQ's worst AIME pass
+  (93.3) beats every plain pass (83.3), and GPQA (86.4–86.9 vs 81.3–82.8) and
+  LiveCodeBench (66.9–69.1 vs 46.9–49.1) do not overlap either. HMMT's passes
+  touch (78.8–90.9 vs 72.7–78.8).
+- **The two models gain in different ways.** Inkling OptiQ's answers are
+  about as long as plain Inkling's (a little longer on math, a little shorter
+  on GPQA and LiveCodeBench). It gains from fewer cut-offs. Its finished
+  answers are more accurate on math and less accurate on GPQA and
+  LiveCodeBench. Qwen4 OptiQ reasons about
+  half as long (median reasoning on AIME 3,816 tokens against 9,119), so far
+  fewer of its answers reach the limit. That removes most of what held the
+  plain build back ("Qwen4" above). On the math and GPQA sets its finished
+  answers are also a little more accurate.
+- **Qwen4 OptiQ lands level with the best builds:** first on AIME, tied
+  with Ornith on HMMT, 2.2 under Ornith on GPQA (0.2 under the card's
+  full-precision 86.9), and second to Qwen3.6 on LiveCodeBench (68.0 vs
+  69.4; window 67.2 vs 70.6). One reading
+  is that plain 4-bit costs Qwen4 reasoning efficiency rather than
+  knowledge, and OptiQ keeps it. The build's card points the same way
+  (thinking-off "Capability" 81.73 vs 64.50 for uniform 4-bit). This is an
+  interpretation; we did not test it.
+- **LiveCodeBench trades cut-offs for wrong code.** Qwen4 OptiQ has 52 wrong
+  finished answers against the plain build's 33. For the same pass and
+  problem, the plain build cut off 24 of those 52, also got 15 wrong and got
+  13 right. So its finished-answer rate dips slightly while the score rises
+  by 20.
+- **Checks, because the Qwen4 jump is large** (the audit's method; nothing
+  found):
+  - Reasoning was on for every math and GPQA answer (reasoning tokens > 0
+    on all 648).
+  - Sampling and prompts were the same as the plain run, with one row per
+    (pass, problem) and no duplicates.
+  - All 21 distinct HMMT answers marked correct with text different from
+    the key are the same value, e.g. `2\sqrt{435}/3` for `\sqrt{1740}/3` and
+    `(4-\pi)/2` for `2-\pi/2`. AIME and GPQA have none.
+  - 30 of the 350 LiveCodeBench answers have an empty think block (at most
+    10 reasoning tokens) on easy problems. The plain build has 28, so this is
+    the model, not the build.
+  - No repetition loops among cut-off answers (same zlib check as the
+    audit), no sandbox kills, timeouts or scorer crashes.
+  - The provisional and final LiveCodeBench scoring agree on every row.
+- **Inkling detail:** OptiQ loops less on LiveCodeBench (20 vs 28). One OptiQ
+  LiveCodeBench answer was killed by the sandbox's 1,536 MiB memory cap and
+  counts as wrong.
+- **One run per build.** The Qwen4 OptiQ numbers are a single run on Splash
+  1.8.0 (2026-12-31 to 2027-01-02), the same server version as the plain
+  run.
 
 ## Not comparable without more work
 
@@ -242,5 +317,7 @@ the sandbox's 1,536 MiB memory cap and counts as wrong.
   temperature 1.0. Inkling's settings and reasoning effort are not stated.
 - **Not published.** No AIME, HMMT or LiveCodeBench numbers are published for
   Ornith 1.5, Inkling 2 Mini or Qwen4-35B-A3B, so ours are the only ones.
+  The Qwen4 OptiQ card's own scores are thinking off only (that run's
+  `published.md`).
 - **4-bit vs full precision.** These are 4-bit quantizations; the published
   numbers are for full-precision weights.
