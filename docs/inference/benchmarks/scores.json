@@ -1,0 +1,335 @@
+{
+ "qwen36-optiq4-splash-256k-20261130": {
+  "aime26": {
+   "correct": 111,
+   "n": 120,
+   "score": 92.5,
+   "per_pass": {
+    "0": 90.0,
+    "1": 96.7,
+    "2": 93.3,
+    "3": 90.0
+   },
+   "cut_off": 5,
+   "finished_right": 96.5
+  },
+  "hmmt26": {
+   "correct": 111,
+   "n": 132,
+   "score": 84.1,
+   "per_pass": {
+    "0": 84.8,
+    "1": 90.9,
+    "2": 81.8,
+    "3": 78.8
+   },
+   "cut_off": 11,
+   "finished_right": 91.7
+  },
+  "gpqa": {
+   "correct": 342,
+   "n": 396,
+   "score": 86.4,
+   "per_pass": {
+    "0": 85.9,
+    "1": 86.9
+   },
+   "cut_off": 4,
+   "finished_right": 87.2,
+   "regraded": [
+    "0:rec4r4KWNLrT7g2kR",
+    "0:recK9F5aqdaybl8bb",
+    "0:recKcjTwONILZqHAX",
+    "0:rechgQucGlrnt8KRV",
+    "0:recrNbtgTNoabJJi6",
+    "1:recJpyGtGIsxulevT",
+    "1:recNFJjE5PPTqVJGv",
+    "1:reckYqR92oJkqJXkE"
+   ]
+  },
+  "lcb": {
+   "correct": 243,
+   "n": 350,
+   "score": 69.4,
+   "per_pass": {
+    "0": 69.1,
+    "1": 69.7
+   },
+   "cut_off": 45,
+   "finished_right": 79.7,
+   "window_correct": 185,
+   "window_n": 262,
+   "window": 70.6
+  }
+ },
+ "ornith15-optiq4-splash-256k-20261202": {
+  "aime26": {
+   "correct": 111,
+   "n": 120,
+   "score": 92.5,
+   "per_pass": {
+    "0": 93.3,
+    "1": 90.0,
+    "2": 93.3,
+    "3": 93.3
+   },
+   "cut_off": 9,
+   "finished_right": 100.0
+  },
+  "hmmt26": {
+   "correct": 112,
+   "n": 132,
+   "score": 84.8,
+   "per_pass": {
+    "0": 87.9,
+    "1": 84.8,
+    "2": 84.8,
+    "3": 81.8
+   },
+   "cut_off": 16,
+   "finished_right": 95.7
+  },
+  "gpqa": {
+   "correct": 352,
+   "n": 396,
+   "score": 88.9,
+   "per_pass": {
+    "0": 87.4,
+    "1": 90.4
+   },
+   "cut_off": 13,
+   "finished_right": 91.9,
+   "regraded": []
+  },
+  "lcb": {
+   "correct": 234,
+   "n": 350,
+   "score": 66.9,
+   "per_pass": {
+    "0": 68.0,
+    "1": 65.7
+   },
+   "cut_off": 92,
+   "finished_right": 90.3,
+   "window_correct": 167,
+   "window_n": 262,
+   "window": 63.7
+  }
+ },
+ "inkling2mini-4bit-splash-256k-20261202": {
+  "aime26": {
+   "correct": 110,
+   "n": 120,
+   "score": 91.7,
+   "per_pass": {
+    "0": 96.7,
+    "1": 96.7,
+    "2": 83.3,
+    "3": 90.0
+   },
+   "cut_off": 8,
+   "finished_right": 98.2
+  },
+  "hmmt26": {
+   "correct": 113,
+   "n": 132,
+   "score": 85.6,
+   "per_pass": {
+    "0": 87.9,
+    "1": 78.8,
+    "2": 87.9,
+    "3": 87.9
+   },
+   "cut_off": 11,
+   "finished_right": 93.4
+  },
+  "gpqa": {
+   "correct": 339,
+   "n": 396,
+   "score": 85.6,
+   "per_pass": {
+    "0": 83.3,
+    "1": 87.9
+   },
+   "cut_off": 20,
+   "finished_right": 90.2,
+   "regraded": []
+  },
+  "lcb": {
+   "correct": 203,
+   "n": 350,
+   "score": 58.0,
+   "per_pass": {
+    "0": 56.6,
+    "1": 59.4
+   },
+   "cut_off": 137,
+   "finished_right": 95.3,
+   "window_correct": 150,
+   "window_n": 262,
+   "window": 57.3
+  }
+ },
+ "inkling2mini-optiq4-splash-256k-20261210": {
+  "aime26": {
+   "correct": 113,
+   "n": 120,
+   "score": 94.2,
+   "per_pass": {
+    "0": 96.7,
+    "1": 86.7,
+    "2": 96.7,
+    "3": 96.7
+   },
+   "cut_off": 7,
+   "finished_right": 100.0
+  },
+  "hmmt26": {
+   "correct": 118,
+   "n": 132,
+   "score": 89.4,
+   "per_pass": {
+    "0": 93.9,
+    "1": 87.9,
+    "2": 84.8,
+    "3": 90.9
+   },
+   "cut_off": 8,
+   "finished_right": 95.2
+  },
+  "gpqa": {
+   "correct": 339,
+   "n": 396,
+   "score": 85.6,
+   "per_pass": {
+    "0": 85.4,
+    "1": 85.9
+   },
+   "cut_off": 13,
+   "finished_right": 88.5,
+   "regraded": []
+  },
+  "lcb": {
+   "correct": 216,
+   "n": 350,
+   "score": 61.7,
+   "per_pass": {
+    "0": 61.7,
+    "1": 61.7
+   },
+   "cut_off": 114,
+   "finished_right": 91.5,
+   "window_correct": 161,
+   "window_n": 262,
+   "window": 61.5
+  }
+ },
+ "qwen4-4bit-splash-256k-20261209": {
+  "aime26": {
+   "correct": 100,
+   "n": 120,
+   "score": 83.3,
+   "per_pass": {
+    "0": 83.3,
+    "1": 83.3,
+    "2": 83.3,
+    "3": 83.3
+   },
+   "cut_off": 14,
+   "finished_right": 94.3
+  },
+  "hmmt26": {
+   "correct": 100,
+   "n": 132,
+   "score": 75.8,
+   "per_pass": {
+    "0": 75.8,
+    "1": 75.8,
+    "2": 78.8,
+    "3": 72.7
+   },
+   "cut_off": 24,
+   "finished_right": 92.6
+  },
+  "gpqa": {
+   "correct": 325,
+   "n": 396,
+   "score": 82.1,
+   "per_pass": {
+    "0": 81.3,
+    "1": 82.8
+   },
+   "cut_off": 24,
+   "finished_right": 87.4,
+   "regraded": []
+  },
+  "lcb": {
+   "correct": 168,
+   "n": 350,
+   "score": 48.0,
+   "per_pass": {
+    "0": 49.1,
+    "1": 46.9
+   },
+   "cut_off": 149,
+   "finished_right": 83.6,
+   "window_correct": 121,
+   "window_n": 262,
+   "window": 46.2
+  }
+ },
+ "qwen4-optiq4-splash-256k-20261227": {
+  "aime26": {
+   "correct": 115,
+   "n": 120,
+   "score": 95.8,
+   "per_pass": {
+    "0": 96.7,
+    "1": 93.3,
+    "2": 96.7,
+    "3": 96.7
+   },
+   "cut_off": 4,
+   "finished_right": 99.1
+  },
+  "hmmt26": {
+   "correct": 112,
+   "n": 132,
+   "score": 84.8,
+   "per_pass": {
+    "0": 87.9,
+    "1": 81.8,
+    "2": 78.8,
+    "3": 90.9
+   },
+   "cut_off": 14,
+   "finished_right": 94.9
+  },
+  "gpqa": {
+   "correct": 343,
+   "n": 396,
+   "score": 86.6,
+   "per_pass": {
+    "0": 86.4,
+    "1": 86.9
+   },
+   "cut_off": 13,
+   "finished_right": 89.6,
+   "regraded": []
+  },
+  "lcb": {
+   "correct": 238,
+   "n": 350,
+   "score": 68.0,
+   "per_pass": {
+    "0": 69.1,
+    "1": 66.9
+   },
+   "cut_off": 60,
+   "finished_right": 82.1,
+   "window_correct": 176,
+   "window_n": 262,
+   "window": 67.2
+  }
+ }
+}

@@ -3,13 +3,13 @@
 Retrieved 2026-12-27. Our numbers are for `mlx-community/Qwen4-35B-A3B-OptiQ-4bit`
 at the default reasoning effort (high), with the same settings as the plain
 4-bit run (`../qwen4-4bit-splash-256k-20261209/published.md`). Full comparison
-and checks: `../README.md`.
+and checks: `../../../README.md`.
 
 | benchmark | ours (avg pass@1) | published | source |
 |---|---|---|---|
 | AIME 2026 | 95.8 (4 passes) | not published | [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | HMMT Feb 2026 | 84.8 (4 passes) | not published | same |
-| GPQA Diamond | 86.7 (2 passes) | 86.9 (full precision) | model card, [score chart](https://qianwen-res.oss-accelerate.aliyuncs.com/qwen4-35ba3b/score.png) |
+| GPQA Diamond | 86.6 (2 passes) | 86.9 (full precision) | model card, [score chart](https://qianwen-res.oss-accelerate.aliyuncs.com/qwen4-35ba3b/score.png) |
 | LiveCodeBench v6 | 68.0 all 175 / 67.2 Feb–May 2025 window (2 passes) | not published | model card |
 
 What the OptiQ build's card says

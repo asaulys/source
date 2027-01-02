@@ -2,13 +2,13 @@
 
 Retrieved 2026-12-09. Our numbers are for the 4-bit MLX quantization
 (`mlx-community/Qwen3.6-35B-A3B-OptiQ-4bit`); the published ones are for the
-full-precision model. Full comparison and audit: `../README.md`.
+full-precision model. Full comparison and audit: `../../../README.md`.
 
 | benchmark | ours (avg pass@1) | published | source |
 |---|---|---|---|
 | AIME 2026 (I & II) | 92.5 (4 passes) | 92.7 | [Qwen model card](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
 | HMMT Feb 2026 | 84.1 (4 passes) | 83.6 | [Qwen model card](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
-| GPQA (Diamond) | 84.3 (2 passes) | 86.0 | [Qwen model card](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
+| GPQA (Diamond) | 86.4 (2 passes; 84.3 before the 2027-01-02 letter regrade) | 86.0 | [Qwen model card](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
 | LiveCodeBench v6 | 69.4 all 175 / 70.6 Feb–May 2025 window (2 passes) | 80.4 | [Qwen model card](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
 
 What the card says about its settings:
